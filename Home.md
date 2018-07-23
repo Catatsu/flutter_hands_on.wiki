@@ -2,7 +2,7 @@
 
 # Index
 
-0. はじめに: とても大事なこと (10min)
+0. [はじめに: とても大事なこと](/Catatsu/flutter_hands_on/wiki/0.-はじめに.md) (10min)
 1. [Flutterの概要](/Catatsu/flutter_hands_on/wiki/1.-Flutterの概要) (5min)
 2. [開発環境の構築](/Catatsu/flutter_hands_on/wiki/2-開発環境の構築.md) (30min)
 3. [TODOアプリ実践① リスト](/Catatsu/flutter_hands_on/wiki/3-実践1-リスト.md) (20min)
